@@ -1,0 +1,9 @@
+[
+{"name":"All Israel News via Google News","url":"https://news.google.com/rss/search?q=site%3Aallisraelnews.com&hl=en-US&gl=US&ceid=US%3Aen","category":"Israel"},
+{"name":"BBC World","url":"https://feeds.bbci.co.uk/news/world/rss.xml","category":"auto"},
+{"name":"The Guardian World","url":"https://www.theguardian.com/world/rss","category":"auto"},
+{"name":"NPR","url":"https://feeds.npr.org/1001/rss.xml","category":"auto"},
+{"name":"France 24","url":"https://www.france24.com/en/rss","category":"auto"},
+{"name":"Open Doors","url":"https://www.opendoorsus.org/stories/rss.xml","category":"Persecution"},
+{"name":"USGS Significant Earthquakes","url":"https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom","category":"Natural Disasters"}
+]
