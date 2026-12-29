@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-29T16:02:13.545651+00:00",
+  "updated_at": "2026-12-29T21:56:28.315144+00:00",
   "articles": [
+    {
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "source": "The Guardian World",
+      "category": "Israel",
+      "published": "2026-12-29T21:16:47+00:00",
+      "image": "https://i.guim.co.uk/img/media/59d950df6de16ea1d95151d808a5f653b4586da4/1336_385_5500_4402/master/5500.jpg?width=140&quality=85&auto=format&fit=max&s=9de1ee59769fb26328c27770f9526193",
+      "description": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and s"
+    },
+    {
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-29T20:40:58+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+      "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+    },
+    {
+      "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+      "source": "NPR",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-29T20:01:21+00:00",
+      "image": "",
+      "description": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk"
+    },
+    {
+      "title": "Morocco considers Jewish prayer room at Marrakech airport as ties with Israel grow - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXhwMjlpYWs3VG9ZNm8zY045TG5rd0NPREszbjE0eGlPdmswUXR1UDEzSmd1WnlZLTJ6a2daTWExNTRSUS05R2JfWUtWNGlGdmE0NjM2UHlLRGFJd3NaM3V0czE1bHBvUlpFLVBrMFJsTWhQNThYTkF1MGhJNHFyM0JXSjNVRTF5QV9yTlZ1aENwU2VQYV85WkctMFBBUTRTeUdYNG41LWJMazQ4?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2026-12-29T19:58:57+00:00",
+      "image": "",
+      "description": "Morocco considers Jewish prayer room at Marrakech airport as ties with Israel grow All Israel News"
+    },
+    {
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Natural Disasters",
+      "published": "2026-12-29T17:48:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c6b/live/17ce1a90-03af-11f2-857b-116d6e26972c.jpg",
+      "description": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours."
+    },
+    {
+      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-29T17:22:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=62de77bf146d00a5e3689d1f13f6b2ba",
+      "description": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Mo"
+    },
+    {
+      "title": "Gaza: Holding on to joy in an act of defiance",
+      "url": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
+      "source": "France 24",
+      "category": "Israel",
+      "published": "2026-12-29T17:04:58+00:00",
+      "image": "https://s.france24.com/media/display/3608b48c-03a7-11f2-91dd-59ec80bf33d0/w:1024/p:16x9/EN-20261229-171230-171413-CS.jpg",
+      "description": "In Gaza, where the war has devastated daily life, moments of joy have become an act of defiance. From children following a man dressed as Santa Claus through the streets of Gaza City to a university graduation and a wedding, Palestinians are finding "
+    },
+    {
+      "title": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
+      "url": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-29T16:48:03+00:00",
+      "image": "https://s.france24.com/media/display/501edd3a-03a5-11f2-be9c-c96e65c7c051/w:1024/p:16x9/EN-20261229-160854-161903-CS.jpg",
+      "description": "UN Secretary-General Antonio Guterres called Tuesday for halting any further military conflict in Cuba after US strikes in the island, speaking at an emergency meeting of the Security Council. \"All concerned must step back from further military actio"
+    },
+    {
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-29T16:44:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+      "description": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology."
+    },
+    {
+      "title": "Netanyahu ally pushes nationwide pork ban in bid to divide Eisenkot’s ultra-Orthodox, liberal coalition partners - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV3c2VENZUUktTll5R00yem5pOU8yaWVLdDg0MFV5cmRJLW1LXzNfdGVjME5HUkxscUh4Y09DbWdDcncwQ29tQ3g4OU1weFE5di1VaXB6VFpYaFUzSksxUkI0R0N3YnUzc1I4cmdDMkV0bzFtQXBKeHhNSUpyOWh3dkJKNTA5YTBRMExUZVZpUzlGMzdNdWJDdDhua3VUVHE5YS1lRGs2dHY5U0g0VWNLOFZmY2I5cjFObzNkd1BURC16VFBwM2RkdFZEc2FPOGtwZWc?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2026-12-29T15:18:00+00:00",
+      "image": "",
+      "description": "Netanyahu ally pushes nationwide pork ban in bid to divide Eisenkot’s ultra-Orthodox, liberal coalition partners All Israel News"
+    },
     {
       "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
       "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
@@ -27,6 +117,15 @@
       "published": "2026-12-29T13:00:54+00:00",
       "image": "https://i.guim.co.uk/img/media/7ee09812e595f1ac5433d011bacb8ece6bd51b3f/171_0_2358_1887/master/2358.jpg?width=140&quality=85&auto=format&fit=max&s=e39a524d19995414936472219774247c",
       "description": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users sh"
+    },
+    {
+      "title": "Arab party leader Abbas gives Israeli PM Eisenkot one-month deadline to include his party in the coalition - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYmNicFlKR1JFQTgtM1IyZmNFTFF1Nks1Z00xTFVScnkyZ181SVFjZlRrMTl2TnVnaFc3dXhwOU1ON3ZQSXFhSmVJTEdHRXc2aXlvQjlJaWdhYjdkc25GN1o2WGk1bWpULVJ3Q2l1cHVJaGJoR01MYThIY0xVb1ZLTHlwcC1Jd01JcDNNNHlqY3pyd2hMeXB2TTVVTWFLbnVQeEZsdU5WYjhvOXFCOTFjeVl3?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2026-12-29T12:55:36+00:00",
+      "image": "",
+      "description": "Arab party leader Abbas gives Israeli PM Eisenkot one-month deadline to include his party in the coalition All Israel News"
     },
     {
       "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
@@ -81,6 +180,15 @@
       "published": "2026-12-29T11:22:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
       "description": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border."
+    },
+    {
+      "title": "Eisenkot warns that Israel’s enemies are trying to exploit societal rift, appeals to Netanyahu to lower flames of alleged incitement - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQM2FlalF3cE9MR19mUHRCVDJaTGtyQTdsNG1zeHJNaHgxVk44dUZxQWhIck5pM1J0X25nbWlVR3ZuMjNsZU9fekt5M1NSUW5USTJLdU5vU3BxaTRjR0E4YTFhNEo0Zl8xYkU0cWQ5VndOU3pCVllTWndXMW5YRTd4cjNLbzZjRXgxUUxMenpZWGFXdDlDeE1TLXlmckIyempvV2o3X0dNZWgwY3Q4eVM2cVhDbjI0eWZ3dlNsblduNzRyUkM1VXc3aHB2dmNkMHRfa244c1NMR3ROS2pt?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2026-12-29T09:48:26+00:00",
+      "image": "",
+      "description": "Eisenkot warns that Israel’s enemies are trying to exploit societal rift, appeals to Netanyahu to lower flames of alleged incitement All Israel News"
     },
     {
       "title": "M 4.6 - 167 km SSW of Severo-Kuril’sk, Russia",
@@ -1631,6 +1739,15 @@
       "description": "Ukraine tests satellite connectivity for digital identity documents in Diia Biometric Update"
     },
     {
+      "title": "Evangelical Christian friends, support of Israel is based on what the Bible says – not the country's prime minister or government - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaDB0SHRFN1lwM1NnTEV6cER0ZGJVYVFFMXVVYUhiNG1nSWczbWdwZGEzYnF3VEpmeHFOdGZkY2FZVFFKcDhMUU5xZzNOSklRM1J5b0x4c280MjJDU2lrZk9sRjVDM1A0YWtKd01BY1FQUTBHSWM3U1pVTUpTMzI4R1lIZ0Exb2dXWEJfZk1UOTlRMHNhaExVVFB5blVTdVgxMWJXMVB1TE9LNnkxdzg1Rzc0aUNjUEExVmEySVAzQjIzbDdwbTV2ZGRleW9fZDBZUlVNa1pUYUY2NkFWTXBYbWdRRzJ0dw?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2026-12-23T19:16:46+00:00",
+      "image": "",
+      "description": "Evangelical Christian friends, support of Israel is based on what the Bible says – not the country's prime minister or government All Israel News"
+    },
+    {
       "title": "EXPOSED: ACLJ Goes After Biden DHS Records - American Center for Law and Justice",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yTkUxUGFsVy1CY1MzR3NFQlpJbDZ4bGNjbzFCQjNRMzNBSlZvbW1aQ0cteDhOZ2hwSnNmVV9HYXRkTFIxajdvVEN0T0pnZF9EWmFlVDJLSjdKTS0zRjhYWnZjb2VpdUNiSG83Vkw4dVpZU09DTGtLSnNUdmdNUQ?oc=5",
       "source": "Christian persecution coverage via Google News",
@@ -2583,69 +2700,6 @@
       "published": "2026-12-16T08:00:00+00:00",
       "image": "",
       "description": "The Rise of Islam in the West and Christian Persecution, Part 2: The United Kingdom International Christian Concern"
-    },
-    {
-      "title": "3 Republicans urge Trump to confront Christian persecution with Nigerian president at G20 Summit - EWTN News",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa3hxNS1xaTAyTFJ4U0dvRTlTd2xVanZIT0lhU3V0SWhBbk85YmZRTERoNTFNcU94ZXpDMG4wYWZLeDVkdVItdzloS3FWbWVsQjRTdHk1THNfaDVHVUtIRUxNS3BhVmNWUl92b2ZxM1lINHRtQ1VJR1k2UjFOdHVEbmc2WHNva0E2VWN0bFBMSC1aS2p2eW5yOC04c05VOGdVd0lsb05nUU1DN0dqaVAyMTBIY1hZRzZELTh2cFk0eXVRTEtTOHIxQ3FR?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-16T08:00:00+00:00",
-      "image": "",
-      "description": "3 Republicans urge Trump to confront Christian persecution with Nigerian president at G20 Summit EWTN News"
-    },
-    {
-      "title": "Karnataka Moves to Scrap Anti-Conversion Law - International Christian Concern - International Christian Concern",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNEtST0hRaEVRd3JnaU5BbEpLRnAwV1RxWFBJNDRrSHlFa2E0VFZjRklFWnhnUWZTUmU0ZmZ3OWxjTThFRFRBUk1xZmRtdXJfMmt1eDJSOHpTNlp0UlpKZmlDRUJtTXBLSzBMcEp1MUlKRm9qYTNJaVRUMWZEVXVRUXB5cXdRaTA?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-16T08:00:00+00:00",
-      "image": "",
-      "description": "Karnataka Moves to Scrap Anti-Conversion Law - International Christian Concern International Christian Concern"
-    },
-    {
-      "title": "Nicaragua’s Persecution of the Catholic Church Enters a New Phase: 30,608 Violations and a Climate of Fear - ZENIT - English",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ0VTWWJjaURqQ1FCeVFfQWZ6aklid2h5cmJ6NXpXVm5TZWtjY2lRQXJTUHFDMmhwLXJYX3ZqRTdoUkRpMjRocC05OUdqS2hFUVhCUmJyeHZGdmxwcGlfN05mTlpNam9SNzI3QVJNOXNiekNEZmpyRTlYamRmVHJyWWpsZTV5aGh1N3d3VVJJRmZSSDRJSmEtdmtEdHJkTWpJS3ZXbmkwWlowSHRYdnhpVDlBeHhWMmU4cDRKT3BxY2JRdUpKRFNHQmZBcjdkZw?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-16T08:00:00+00:00",
-      "image": "",
-      "description": "Nicaragua’s Persecution of the Catholic Church Enters a New Phase: 30,608 Violations and a Climate of Fear ZENIT - English"
-    },
-    {
-      "title": "Founder of charity for persecuted Christians prosecuted for unauthorised letting in Dublin city - The Irish Times",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb2cyMGhYcGJoOE9pRVotbHVUbWlub3djc1QzRnJJeE54cUtOd2dQOFNpc29TRFVlWDdGaEdJZ0dUd1RvWTg5bFJYS1NzUllwY2w2M2VFSEtmbmh2dU5fRFNReUgwUS11VXlGSUtPMDdzeUVWNzR4UFlSZ0czQW9PczF2NXhMcXdpeFUtbnAxS0h2U05VX0RqZGpEZndtYjVpZ205WGRqcWZLVFA0R3NkU2toRHRxbVJqRGtmMGhJY3JBd3ZMNFE?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-16T08:00:00+00:00",
-      "image": "",
-      "description": "Founder of charity for persecuted Christians prosecuted for unauthorised letting in Dublin city The Irish Times"
-    },
-    {
-      "title": "A Framework for State-Endorsed Digital Identity Gears Up - GovTech",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeVFlbkM2VldKWEpXSGF3cWpsZ3hwUkdaR19tYmhveUg4bGszY0NtRVhxR1VwUmxGQ3NFMS1Id3lhRHltdlZGX1oyNllySl9kbGpUTS1tbjJkcnd1WFFocEJYdzJPRzlQSE9yNXRtZkswbkNwbVYtU0dCdGp2MWhHY1lNY2M0b3ZYNmpaU3UyRzZaTW9SSFVpM0ExTQ?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-16T08:00:00+00:00",
-      "image": "",
-      "description": "A Framework for State-Endorsed Digital Identity Gears Up GovTech"
-    },
-    {
-      "title": "West Africa adopts biometric ID card for regional travel from January 2027 - GhanaWeb",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSW9UbDJvZ0RGSjd5Z0EyRHZKdU5jRlFHNHdXZ0VhMXIwM0d5QnJWXzI4VEU1dlFVcTZnYXM4QXZHdURQV3RzUF8wVDBtYTVkUkRaNG5QTHk2T1ZnU0JzWXFVdEpMSlNDbExweXZSV2E1QXlYTm1BWF8tYlhmeVlNak84RTlRRWFpbUFIbm9WNklXdGRKckFJWDRmMGpQeTE0U2t4aGt0M1BBRzR5SHZBaEswOFdsaHJYYTFYYWdudFA0ZVVMQnBoVEN4MWF5aVFaNWNYcFh6aw?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-15T21:08:47+00:00",
-      "image": "",
-      "description": "West Africa adopts biometric ID card for regional travel from January 2027 GhanaWeb"
-    },
-    {
-      "title": "Organization of American States recognizes significance of Christmas amid Christian persecution - EWTN News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSmtVS2VfSDdlYWVWSG45TjJ2ZzZJSEJybEplVk5rOGtVanVaNFJBdWhBS3FsQ2FLamY0OUlGSWNBYjlHOEtDSVlQX09hU3o0LWJxLXl4VVBEMEhHXzh5X19YcExUNER1NzlTbGhTVU9kdVFtVVc0bjNINTJqVzdndE11UDVxLTRlSTFFaTZha19oTnR2WG4tNVZxR1phVGdKN2F2UmlDM1NvWXlnTjlNVXFNTUNYNDZsOUNOQTFSS0N4aFlfOG5LUQ?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-15T20:47:00+00:00",
-      "image": "",
-      "description": "Organization of American States recognizes significance of Christmas amid Christian persecution EWTN News"
     }
   ]
 }
