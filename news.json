@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-30T02:44:39.816697+00:00",
+  "updated_at": "2026-12-30T09:57:44.260527+00:00",
   "articles": [
+    {
+      "title": "Widespread power cuts as Russia strikes ahead of truce",
+      "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-30T09:31:58+00:00",
+      "image": "https://s.france24.com/media/display/722f719e-0433-11f2-a22b-595a5dbdf734/w:1024/p:16x9/EN-20261230-100633-100955-CS.jpg",
+      "description": "Russian overnight attacks have disrupted water and electricity supplies across Ukraine, including in the capital, Kyiv, just ahead of a planned 48-hour New Year truce. The attacks come as Moscow and Kyiv prepare for a prisoner-of-war exchange. France"
+    },
+    {
+      "title": "Ukraine: Blasts ring out across Kyiv",
+      "url": "https://www.france24.com/en/ukraine-blasts-ring-out-across-kyiv",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-30T09:30:39+00:00",
+      "image": "https://s.france24.com/media/display/0dee37ec-0433-11f2-82fa-b345180e84f4/w:1024/p:16x9/EN-20261230-091420-091621-CS.jpg",
+      "description": "Russian overnight attacks have disrupted water and electricity supplies across Ukraine, including in the capital, Kyiv, just ahead of a planned 48-hour New Year truce. The attacks come as Moscow and Kyiv prepare for a prisoner-of-war exchange. France"
+    },
+    {
+      "title": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
+      "url": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-30T08:50:31+00:00",
+      "image": "https://i.guim.co.uk/img/media/9e07c6077ba013c9c40edb46a8015ce268d0d3e3/1850_13_5049_4042/master/5049.jpg?width=140&quality=85&auto=format&fit=max&s=412d5fc1efc6057bbaba0c511ca79189",
+      "description": "Average price of home was £270,693 in December, a drop of 0.4% from month earlier, Nationwide says Business live – latest updates House price growth flatlined in 2026, in the weakest performance for the UK housing market since January 2024, as prospe"
+    },
+    {
+      "title": "AI agents could be tasked with running disinformation drives, experts warn",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+      "source": "The Guardian World",
+      "category": "Deception",
+      "published": "2026-12-30T08:00:16+00:00",
+      "image": "https://i.guim.co.uk/img/media/4c1373189f950b6afdd722c2865cbc29fc9ba9bb/529_461_379_303/master/379.png?width=140&quality=85&auto=format&fit=max&s=502a87b75450786ceb3184dc37364edc",
+      "description": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked wit"
+    },
+    {
+      "title": "IDF creates 4th military branch to advance AI, robotics and autonomous warfare - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZE1hQVlzQ0Z1T09PSE1jU2sxN1cyX1FjQXhidnI0cjYwa2FUdnFIdjVjSi1IQmNUZGdBNnVVZ3lZd0JzRDRuN0JGLTNYMy1RekRtRjY1LVFNa0V2RUx3V1JqTXBaTjdFNnRDeEFEazZZYmt1eXQwTVdZY3MxMzNXTGlqcGtaLWp5VFZBa0F4MGNzU2R6X2lGSWRuaGtQZ0lHakZXbXVn?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2026-12-30T06:25:05+00:00",
+      "image": "",
+      "description": "IDF creates 4th military branch to advance AI, robotics and autonomous warfare All Israel News"
+    },
+    {
+      "title": "China nearing completion of new military runway in disputed South China Sea",
+      "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-30T04:00:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/ddc7daec542c8a1b58eeb63d60cbddb8745b0272/0_2093_9715_7768/master/9715.jpg?width=140&quality=85&auto=format&fit=max&s=ed81b774b19c654b8892c9e1b05c4445",
+      "description": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts say China is on track to complete a runway in 2027 on a large island military base in the disputed South China Sea near Vietnam, as Beijing "
+    },
     {
       "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
       "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
@@ -9,6 +63,15 @@
       "published": "2026-12-30T00:59:52+00:00",
       "image": "https://s.france24.com/media/display/70c6bb2c-03e4-11f2-88d1-c96e65c7c051/w:1024/p:16x9/2026-12-28T090044Z-1544699869-RC2VGPARS426-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
       "description": "Russian missiles struck Kyiv early Wednesday, hours before a US-brokered 48-hour New Year ceasefire was due to begin, after Ukrainian President Volodymyr Zelensky warned Moscow was preparing a major assault. The attacks came as Russian strikes contin"
+    },
+    {
+      "title": "Jewish and Arab doctors unite to prevent 'sabotage' of Israel’s health system - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWpZLWVpdk9wSEtuUVdNSlg5QXZnaUFlX0lnVGoxUkdXbEZiNk4zSnhwQ3djT3NKVkxpUm1MdWQwN19UT1J2V09EYnJCYmRxVWM3Z2hyemhCbGZKVlRWOTZFblpMSWNYWUFBTVo3YXY5QlFEUnRicmh4YnUxMmlOMnpWR0M0Z0NLYUlzODlLU2JDS25Jc1I1M3ZOQjh0QzRkY0E?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2026-12-29T23:53:23+00:00",
+      "image": "",
+      "description": "Jewish and Arab doctors unite to prevent 'sabotage' of Israel’s health system All Israel News"
     },
     {
       "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
@@ -522,6 +585,15 @@
       "published": "2026-12-28T10:27:14.919000+00:00",
       "image": "",
       "description": "USGS earthquake event"
+    },
+    {
+      "title": "Hezbollah claims massive Beirut explosion caused by factory fire; IDF continues striking terror targets in east Lebanon - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUHRKVlhGa1YwMmJYLTREWXhWN21rakYxRzQ3dlRmNU9jM2VrSzA2SV9TNDNncWhJRUZjUGVHcm1hYWNSR0xLRlluQzh3bFBFMldmakNiLUs4LTNGVVhLaXdmSW9TNHdfX3l0MHMzLUFXVXJhMWFoamVHZU9ueWNTbjZHbVNoS2tCazZtWmtqRVdXcGFyYWVpR1RaWG9CR0wwMkhwX2wyakJMMzRjWDVDRy1yU2NFMkE5VXk0MDBrS0J4TWtLVFRxNDh0SlcxSUY4NmVkOTR4T2VyQjh5VkYw?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2026-12-28T10:01:43+00:00",
+      "image": "",
+      "description": "Hezbollah claims massive Beirut explosion caused by factory fire; IDF continues striking terror targets in east Lebanon All Israel News"
     },
     {
       "title": "Sri Lanka to Begin Digital ID Rollout With Infosys in Q1 2027: What Citizens Need to Know - Techgenyz",
@@ -2628,78 +2700,6 @@
       "published": "2026-12-17T13:37:28+00:00",
       "image": "",
       "description": "The four borders of Israel: How the Jewish state's boundaries were actually determined All Israel News"
-    },
-    {
-      "title": "Christian persecution is rising in Europe, not just Africa - Christian Post",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZTVycFFXTG16dXk5RDlMVEpkMzFhdnFEM0pKLTJTSjh2eHNCSkU1X2NFNjN0eE9EY19XcUpqQ0FOQU5sQ01wVkdQdDQyUHRXWHotQ1VaZ1FoTVpZNUs4ZTFGNTlRV280NGJZTzhDcU54b3JndEdkaFJ6M0c4eU5Pem1CYkxXeW1kNHdlaHFsczU3RmJOXzdxUFBiMzdzNm15?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-17T08:00:00+00:00",
-      "image": "",
-      "description": "Christian persecution is rising in Europe, not just Africa Christian Post"
-    },
-    {
-      "title": "Marsha Blackburn Leads Bipartisan Effort to Condemn Global Christian Persecution - Clarksville Online",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkFGLUt6dmIwVFJMMV9jT1AyMXNMdklMcE1vQ3gzOGZER2VyWDN6eldwVDJ1VldDdXYzMFVKQXZQZ0xhOWk3YmphRlBTNC1QdFdPMDFjRUZFbVo1QThtcFdwTGFnSWljNHZRSE96WFpKSVlkYkZUWEFrWWpUWTBmRmRoS2pJdUNVY3loSnJyVjA0RHlOdnJjeTcwWUpwNWZZM0xUcXdEekZERzd3MW41S2xSZTBaQnd3QU9LMEgtV185Uy1L?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-17T08:00:00+00:00",
-      "image": "",
-      "description": "Marsha Blackburn Leads Bipartisan Effort to Condemn Global Christian Persecution Clarksville Online"
-    },
-    {
-      "title": "Cuba: “The danger is that we become accustomed to surviving and stop living” - Church in Need",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2dhc0d3eGZmb1VaMFloQmZKcGhGbjZkQzlieW4zRk9PTi01S3VqWFhiNWNhdlVDdnpNRGNmdWRXaDJjemlVN0N2QkUteEpYWEFaYnQ1QnVuTmh1R2tnSXhRVXlQdGZBN0tsaEFScldMYjV1Nks5WWt4SXdCWUhBc25PN0lQZGZqU3ZPTEhGQnhKeV81MjdBdHcxSEFMMTZjSVlRUEFB?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-17T08:00:00+00:00",
-      "image": "",
-      "description": "Cuba: “The danger is that we become accustomed to surviving and stop living” Church in Need"
-    },
-    {
-      "title": "Ecowas National Biometric Identity card: All you need to know as Nigeria, Ghana and oda member countries adopt card - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DSW9ORlZJTXc4QTkyQ3ZxRjl4bnEzZjhURUtHOWkxOEVTb3IzajhSREIzajQxWDNiNHVCYmJ1dXhHTUFybWNnVnlBVlZzb2MxZ1VJNEZQU1JKckZlT1HSAWNBVV95cUxNVXNnY1p3OG9sQUhmU2M3ZEFiUVhzYmwtU2tkdndjOTFXS3ZtWE9Kb1NKZlU1eFJwN2RUMG9YYkduMDhMY2xYU1BIR2QyTGJqMjJVclhjaEd0WlVodGcweWJoU0E?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-17T08:00:00+00:00",
-      "image": "",
-      "description": "Ecowas National Biometric Identity card: All you need to know as Nigeria, Ghana and oda member countries adopt card BBC"
-    },
-    {
-      "title": "ECOWAS ID card: 15 countries Nigerians can visit, application fees, requirements - Legit.ng",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNempvcFlrTUNMVTN2NE5GdlVjZnItQmNxejlSNnEzYndxYVpOY2JtcGdCOUlheU1OTjdVMFNON2RzV3h3WGtjSUluc1M5SXlHWUZTa2FuektiRVFEQnZoOGxTZ3NwX2FlU01lTnJpSkt1RHc2UnVMUS1PSVpibUEyWUNpdUJWbmg4a0FZNHNHLWZHdWVDTHdlVGRyQUItQXJTYldGOEwyZndUNDA3c0ZxOHpDYWhiLXNDNkIyb0stRG9oNzFfSG9pNmlzUmd5QQ?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-17T08:00:00+00:00",
-      "image": "",
-      "description": "ECOWAS ID card: 15 countries Nigerians can visit, application fees, requirements Legit.ng"
-    },
-    {
-      "title": "Nigeria launches ECOWAS biometric ID card for passport-free travel - PM News Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVk1YUNDeFJYa2hlVXZ2dHBEUVNwaWt6WFdMSEZsWFlDNUVlVzVBbmdDN1l2SkREbkVwMHVSYXJ1d09NRUNIUnNXLWJMblllMXVESzNxcHd2aU1PWmh3X19haTBNZ3JndEpyem1fQ1gzT2ZIRE96dnlmZUdIZlF5TnFQU0dqMGtuRTlGOXdpdGVQQm40SHIzeE1FVy1OXzI3NmtPM05lTQ?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-17T08:00:00+00:00",
-      "image": "",
-      "description": "Nigeria launches ECOWAS biometric ID card for passport-free travel PM News Nigeria"
-    },
-    {
-      "title": "Programs target digital identity theft by AI and bad actors - Davis Journal",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeExJeEVjZ28teXdnV2lmalZkSVlkRm9WenA4ZGtiWVlMeUc0RjdIQmJZWE5JY0lHaHc1UkpZcjRSb013SjN6dU11TENFSWdwZVFvejVtM2NNRzZDcEt5dFFWMkhoMlhBV2FiSDF4ZUZ0Ym5fRklZaC12cURxcHcweE5rSW5FRVEzZDBmVXBkR3NBQXNWcDlBS1dRWWlxWDMydTRzVGZzWUs0QQ?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-17T03:08:20+00:00",
-      "image": "",
-      "description": "Programs target digital identity theft by AI and bad actors Davis Journal"
-    },
-    {
-      "title": "The ONI says it is moving towards digital identity in Haiti - lenouvelliste.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTlaSnI3REVKdDRpLTJFTEVuenc4OVpERWJsUFNWZF8xc2Y0T3dBV2VyTXFZdXJLT2hHVExodEo2TzFDX0tqZVEtTGM0c1JOaTBxMUhteEttekRsU0ZoX1JoUlJ1Y0dZX1JUYXNiRjBXUVgxeW80NHh2TWY0Y2ZhSFNTcEJ5LXd5cnBCMVl1QW91SzRWNnVKN1pfd0d0RTFJUUR3dHln?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-17T02:51:15+00:00",
-      "image": "",
-      "description": "The ONI says it is moving towards digital identity in Haiti lenouvelliste.com"
     }
   ]
 }
