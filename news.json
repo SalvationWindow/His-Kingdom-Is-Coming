@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-31T03:43:39.055070+00:00",
+  "updated_at": "2026-12-31T11:39:59.507696+00:00",
   "articles": [
+    {
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-31T11:08:35+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg",
+      "description": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
+    },
+    {
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-31T10:52:37+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+      "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+    },
+    {
+      "title": "Russia, Ukraine swap 350 POWs each in US-brokered exchange",
+      "url": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-31T10:25:08+00:00",
+      "image": "https://s.france24.com/media/display/e61e37ec-0501-11f2-805e-c96e65c7c051/w:1024/p:16x9/EN-20261231-100135-100301-CS.jpg",
+      "description": "Russia and Ukraine on Wednesday swapped 350 prisoners of war each under a US-mediated accord that saw hundreds return home earlier this month and will eventually involve 3,404 people. The swap would be the \"largest\" of its kind, according to the Unit"
+    },
+    {
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "source": "NPR",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-31T09:56:52+00:00",
+      "image": "",
+      "description": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas."
+    },
+    {
+      "title": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
+      "url": "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-31T09:39:46+00:00",
+      "image": "https://s.france24.com/media/display/6f03802e-0464-11f2-a1f9-c96e65c7c051/w:1024/p:16x9/Retro-Top10-EN.jpg",
+      "description": "From the capture of Venezuela's Nicolas Maduro to the war in Iran and from the French student protests to the \"blunami\" that positioned Democrats to rein in US President Donald Trump, FRANCE 24 looks back at 10 key events that shaped 2026."
+    },
+    {
+      "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+      "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-31T06:57:46+00:00",
+      "image": "https://i.guim.co.uk/img/media/328c34d94598172a4549cca2b756d2a59bf8f6f6/4_0_4317_3454/master/4317.jpg?width=140&quality=85&auto=format&fit=max&s=10ad33a6a6129972460014a08a868a5f",
+      "description": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thurs"
+    },
+    {
+      "title": "Live: Russia accuses Ukraine of more than 420 truce violations as both countries swap POWs",
+      "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-31T06:31:38+00:00",
+      "image": "https://s.france24.com/media/display/da20d260-0501-11f2-8565-c96e65c7c051/w:1024/p:16x9/AP26364707614963.jpg",
+      "description": "Russia's Defence Ministry on Thusday accused Ukraine of 420 violations of the temporary ceasefire set in place for the New Year, adding that its own forces were strictly observing the truce. The two countries on Thursday also swapped 350 prisoners of"
+    },
+    {
+      "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-31T05:00:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/a8c6de618a3c84958f9963900f8189b9b50e365c/682_0_6442_5152/master/6442.jpg?width=140&quality=85&auto=format&fit=max&s=932a75d3968d69942f2904d4d640fcd1",
+      "description": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number. But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude t"
+    },
     {
       "title": "Trump reportedly mulling new attacks on Iran",
       "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
@@ -117,6 +189,15 @@
       "published": "2026-12-30T12:38:58+00:00",
       "image": "",
       "description": "Jewish advocacy group urges NBA, Golden State Warriors to condemn ‘blood libel’ against Israeli star Avdija All Israel News"
+    },
+    {
+      "title": "Eisenkot gov’t advances plans for establishing an Israeli constitution, justice minister announces - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb25BUllPQVM1Z2JjS3hYT1d3M3pOTzBjdS1TbG0wY3NFRVNodVE2YzJTQWtUVE1FcDA1Rjh3am84T1cyeXo0X29oeWw3OVZBaGRRZkRuU2c1MzlWd3RQWWdSbzVQVnNIbE1fR0c3cjIzdWlGWC1LX1MwQ2tidGtCYmxYQnJWY3ZXdlo1SWVHcHl3Q2tXT3ZvY2djaUM2UGZ5RktPT3ZIVlI1Y3F0OGhRRldNUmtoaVFaVXJYaHhRTQ?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2026-12-30T12:28:55+00:00",
+      "image": "",
+      "description": "Eisenkot gov’t advances plans for establishing an Israeli constitution, justice minister announces All Israel News"
     },
     {
       "title": "Russian barrage hits Ukraine hours before New Year truce",
@@ -2619,87 +2700,6 @@
       "published": "2026-12-21T17:52:01+00:00",
       "image": "",
       "description": "Cyclist finds peace and the true meaning of Christmas in the Holy Land Church in Need"
-    },
-    {
-      "title": "EU Digital Identity Wallet: deadline and Spain's delay - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU1RQdlZxMndnRDBOdjJ5aXlvYUZfVWgzeVBMODBFblNCTmRPTU5VRGlYOFlXVldwX29PMlpiVTVDSXBEQU8wV2dNUGJyQ2M1SXVyZU9ZQmJrWUZ1Q1o1VlNPNUdYUzdzN29OMW9WZjRnbU1aYVI1T0NBb043ekhRenBBaWhLU1lyTzMzVHIzbWNSekRQb3VpdVIwSFloTmpiQlJmWnFNNlNLM3JwQzk4eUZ4N1FCejk4RHhETw?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-21T15:34:09+00:00",
-      "image": "",
-      "description": "EU Digital Identity Wallet: deadline and Spain's delay KarloBag.eu"
-    },
-    {
-      "title": "Iran, Gaza and Saudi normalization: Huckabee outlines agenda for Trump’s first meeting with Israeli PM Eisenkot - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLTlIeHNJRUhPMDlRRF9ZLVh0UklOM2diM3JTSWJiQ2toNGdZOEpuSi1GMVJaNEJnX2tFSGxab0RhV1IwSHkxUFBadThXY1hVLU16cmltR2p4eGYydGV3V0dMNUIxdXBEalVKRE5iN0xYc2FqMUhlX1JNQjBrNG95bXFJaWJzNW9aclNXN1NaSEtIaExPN1VaSlh0NE9JX3RHa3VVOFJiWlIyZzZfZXdHZndZY1JFdFpoTFhQMmFYV1loYWJwSEhFVThqUElrdkE?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-21T14:44:29+00:00",
-      "image": "",
-      "description": "Iran, Gaza and Saudi normalization: Huckabee outlines agenda for Trump’s first meeting with Israeli PM Eisenkot All Israel News"
-    },
-    {
-      "title": "Digital Identity: Global Roundup - THINK Digital Partners",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY0g1MHNzckxWM1pMa3YtaDRobEdDcjBnTWt3Zl9Rd3c4UkltLUhKbjcyVnNNV3NfYS14TXY4MXNXcWQzOVQtUGRmakFublIyM2lWeXQ5NW0tVk1FdS1zZENab0NXMkppX3pKSmNfcmJvMWViVTJyRDdSRGVJZ0tLTmoxX3p2ZU00YVN2VGphY1lvY1E?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-21T10:42:44+00:00",
-      "image": "",
-      "description": "Digital Identity: Global Roundup THINK Digital Partners"
-    },
-    {
-      "title": "West Africa's Biometric ID Card: A New Dawn For Free Movement Or Another Unfulfilled Promise? - Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGpiWXNpbWEwS1VQQzlaTEdwdC1zZnhybTdqRU15WnAtQkdjdEtEY3d0OExMVU1ZSXU5cnhvbnNqTExBUjJpMkQ4SHpWY01hcGR3VlAwQlEzTGMtaFRGM0xQVWUtUFlONnRPVXNmYks0emQ3bWhLakFrR05fbEtxMWJJcFRaQXhySjFXYWNyV29uWmtVelHSAZQBQVVfeXFMTlBoLVhBSGhpNDFwS2xfMUd0LW9zak01Qnc5Zml6ZjZfTHliSFNWTzlib2FzbGZyeWhreHN2Zk5mWTladzlONjBnTDJpZDA0ZEkzZHNTelhBcjBRRzdrcGdOWnI3Wl9zbG5NblVZUTlmQmxTb2pjVHFZR1VtcjJ1LTIyaG9UN000V2laUGJyM2lEMEZGLQ?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-21T10:19:00+00:00",
-      "image": "",
-      "description": "West Africa's Biometric ID Card: A New Dawn For Free Movement Or Another Unfulfilled Promise? Modern Ghana"
-    },
-    {
-      "title": "No passport needed: 11 countries Nigerians can visit from January 2027 - Legit.ng",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc2FKc18wNHc4WTluZDhoaDB4OHdCWDhVNHNKTjJQdHpmaUdDcTNyRXhMUjdUNXVHN0JVSHFlcGprX3k0V2RUSERHZG01X04wZjAxZlhBYU9fY2VuOVVFQTRfQzd3YzRreUlhWEwtYlpBTVpaRVhJTXdwcUhMTGFyOHZHZmd4X1lucFB5TTlHbXFmVHBPdDQ1LVlLcWIyaDZhbnR4WXVKdXZCdDQ4NTRBNzk0SGZaRnBJcG1LZWtoT3NSQ0dIdVdR?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-21T09:23:10+00:00",
-      "image": "",
-      "description": "No passport needed: 11 countries Nigerians can visit from January 2027 Legit.ng"
-    },
-    {
-      "title": "Pray for the Nations At Christmas - Make Jesus Known Everywhere",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vQlFTMXBCQjF5a3dYTzd6ZGNjaURrTEhxRmpSSTRUaU1sNGJYR0k1YWQyZ3BwNWJsaHVZRlFodGlSdG9rVjdCWURCTmU5Qk1ObjNRSXk3ZXg2aURrNVRoUS1TMHZKUdIBbkFVX3lxTE5Wd2NSdldWd3QzWU1GTGhTSFEzUnJoZ1lyRDZZUkc0NHZUWjRJbFRJeGpIcW9ZeVNwUFVkSm1Ea25VNjYzYWFTaTJKa21QS3N0aHV0aGdBbU9rWDNJVThkd3VHclJKMXp6S2otdmRB?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-21T08:00:00+00:00",
-      "image": "",
-      "description": "Pray for the Nations At Christmas Make Jesus Known Everywhere"
-    },
-    {
-      "title": "In Defense of Christians: Advance Bipartisan Senate Resolution Condemning Persecution of Christians - Juicy Ecumenism",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRFBLU0F4NzdiVzJ0Z3NyYjRWT0Q4M0ZQZGtsT29Fa3hBSkdwZ3g5cHdodi1rLUJlUUwzTUZZZV9LeUdKaGpqSnRDaWdmUW9qRVFXaWNaVFYyZC04ODV5c1N3N3d0SE1DbDVlUEZQclI0akk5b2FZWnpBTmN6MmtjTVBMbWk4dEJkRENNVEpENERjNTBFeDlPaA?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-21T06:10:27+00:00",
-      "image": "",
-      "description": "In Defense of Christians: Advance Bipartisan Senate Resolution Condemning Persecution of Christians Juicy Ecumenism"
-    },
-    {
-      "title": "US to ‘leverage’ $1.3 billion military aid to Egypt to free Abdelrazek, Rep. Moore says - exclusive - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15QUl6eTVOQ0hnTjFMbDhLNkZVMmZHT3hqYzBkMWtIc0tKSlJUc1NRNGV3NWYtdjlnY0E0OEo2NGdoaDNVQl9FTVBvZG56bDdsTXVLQ2FDUk9HbWhY?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-20T08:00:00+00:00",
-      "image": "",
-      "description": "US to ‘leverage’ $1.3 billion military aid to Egypt to free Abdelrazek, Rep. Moore says - exclusive The Jerusalem Post"
-    },
-    {
-      "title": "Punjab plans digital identity checks for litigants - The Express Tribune",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaHBFZjdVeUlmLUVXX2hHekEwSEZNUVBWNlcyYWp1WG9mVHNQdHZySHBib1ZEZ29fNm5JbVEybnQ2N3p6elhCNUYtUlNqSjNMSl9EZWdfVlJnVGZCZEdlRkRIdVVNZDltSGp0aGI5T1o5Nm0wOEt2UHcwNzlHT3Q0Z0Ixb0FSU0w0YW5iQ3hiTHLSAZgBQVVfeXFMT0lZY1E5b1hFTGdQUk5xcnppY0lvZVA1bGVXZHplTnZMS2l6ZU5zTlFqdnlfaTNUY3NPM1VZbll3WE95NzdjWGp5VmtlVF9IX1lnam9NNVpEUUkzaWtDNVFZTXlxVkZMSEZXeWMzNTFodzFWUkFJLVBfTjk4Qk5ZWENRczJoVERTSzZZcjVMaVc5RFFnTXR3d1g?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-20T08:00:00+00:00",
-      "image": "",
-      "description": "Punjab plans digital identity checks for litigants The Express Tribune"
     }
   ]
 }
