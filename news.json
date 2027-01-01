@@ -1,6 +1,51 @@
 {
-  "updated_at": "2027-01-01T16:07:55.156460+00:00",
+  "updated_at": "2027-01-01T22:18:37.448453+00:00",
   "articles": [
+    {
+      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+      "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T21:59:01+00:00",
+      "image": "https://s.france24.com/media/display/f186f84e-0628-11f2-8193-dda51d11c6f2/w:1024/p:16x9/AFP-20270101-E3TA8KG-v1-MidRes-UkraineRussiaConflictWarNewYear.jpg",
+      "description": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held."
+    },
+    {
+      "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T21:56:51+00:00",
+      "image": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=070f2da284d1c6ec16d2ffdcaaca133f",
+      "description": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following r"
+    },
+    {
+      "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T21:31:53+00:00",
+      "image": "https://s.france24.com/media/display/1fb73188-062a-11f2-afdf-b345180e84f4/w:1024/p:16x9/capture-f8da1e0f.jpg",
+      "description": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezin"
+    },
+    {
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T20:52:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+      "description": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country."
+    },
+    {
+      "title": "Russia, Ukraine accuse each other of ceasefire violations",
+      "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T16:50:24+00:00",
+      "image": "https://s.france24.com/media/display/1e512d08-0602-11f2-9486-c96e65c7c051/w:1024/p:16x9/EN-20270101-170122-170414-CS.jpg",
+      "description": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow cla"
+    },
     {
       "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
       "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
@@ -54,6 +99,15 @@
       "published": "2027-01-01T14:39:55+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg",
       "description": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead."
+    },
+    {
+      "title": "Israel looking to 2033 - anniversary of Jesus' death and resurrection - for a surge in Christian pilgrims - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVGE3dmZydkpwbVMzeVRPNVVoYmc5cG5BVEI5eTVRS1FTc1ZmZnAtbExVWGoySEc1eC1DVHNpX290TjZGLTNCN19SVkpVN1NqeWhWNlV0WTRiUkhqSzNLYUVaYnByMDBITHAtbWw3bXNVRkJac3liRGVIU250WHB0djVYcUJ1WU9ydklCRF85ZFpkYzhkWXlwcGd4ZElNRlcyeXFDWVZJUVJfTG9LZl9aMXBhSk5kZDZJbWFuLXRHSk1mcWw0?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2027-01-01T14:34:28+00:00",
+      "image": "",
+      "description": "Israel looking to 2033 - anniversary of Jesus' death and resurrection - for a surge in Christian pilgrims All Israel News"
     },
     {
       "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
@@ -2646,60 +2700,6 @@
       "published": "2026-12-23T06:41:24+00:00",
       "image": "",
       "description": "The surprising story behind the image of Islamic prayer in the Israeli Knesset All Israel News"
-    },
-    {
-      "title": "Exemption Was For One Election Only: Delhi High Court Full Bench Directs Bar Associations To Give Full... - Verdictum",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUGdDVlRaOUZWV25mMGc3d1dvcks4YngyRTZuaE1WVmRSbmFfYnN4Q1JjRFR1TmlITmhqSDhCWnMybTZfN3p6MUJIZm1LZWdOVFlZNkhXdzBic1VxdzJ1dHJDVnpyNEJIWTVsT0lhNEJ5XzM3WGxTSnE2SVBFXzc0ZmxhTVZqOUNUX2NKczRBOW9MRVpaNW94cnpENXAtUdIBowFBVV95cUxPblBwZFJzMzNMR09DTnJuSnhUSFRSUGt2TTlHNkp2VjZDQ2dYWURLMzlHMmJWd1NOR2lBX19iNURMMUVhZWNmTy1xNUZsVkxTWW5zM2VrV0hVNzJtRXRzOW8tS3I1eXM3b21uYlJTNVdpbGV6aFRkZFdBLVlaeWs2dWJhZmdPcXFUaUhXQ3Q2Rjd5a0djbGdIT2MwZVE4ZTFVNG5r?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-23T06:11:50+00:00",
-      "image": "",
-      "description": "Exemption Was For One Election Only: Delhi High Court Full Bench Directs Bar Associations To Give Full... Verdictum"
-    },
-    {
-      "title": "Walletz: Luxembourg prepares its digital identity wallet - Paperjam.lu",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd240amxVb0s4Z280cWtXMlE5djRHaVB6dlFETFQzUDU3YllvTl9ORWJ6ZkZIWU12VXM1c09hRDI3WVhCSGZUdlU5dWRLMmJlTjV5NFRBMWYxWXBYQ2dLeU05U2pIdV9rN1lFRkdfaFhYdXBuenpzZjFlRWx5R0IxalV0TGlmcmJJTy01SGxZTQ?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-23T05:48:11+00:00",
-      "image": "",
-      "description": "Walletz: Luxembourg prepares its digital identity wallet Paperjam.lu"
-    },
-    {
-      "title": "Will Israel’s new government make us less hated in the world? - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaS0yc1lNZXRoV0ZxSjl0LW9ydEIyWG4zT0t3MksweGxjTEdqOWNHY0JuOWd5Z3BwSDZoM3VRdXF0a25fcWxzT01lU1VBclUwZ1hZb0J0dzhvYTJUdVlUak1wcWtOb0JwRWlfcVNheUJfeWlKME9ubjlvVm1XV3pya0k0cXZ4RFNHS25hcU1RcTJDR2tw?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-23T05:33:55+00:00",
-      "image": "",
-      "description": "Will Israel’s new government make us less hated in the world? All Israel News"
-    },
-    {
-      "title": "Identity under threat: deepfakes, digital identity theft, and emerging forms of cybercrime - morimor.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOWZVUHVSRkZpblJNbkxjNVhNSzhHSU5xYm9JX0lUSzdrbDNqVlFueWJnRHBEQ18tYXNHY3FBRzJOSW1od0d4ZFpHUUs2V3NxRnNxNXY3S2MtLWc0UjRXaHV0TlRkR1poMk9PUS1peWxIRmY4eGRYTW1IdDdRWHp0MU1TdkhqTE45UHpEQmF6QkFiZkhuQTZPc0ZWdXQwMG9icmdaZnVvbjl3YVBj?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-23T05:24:09+00:00",
-      "image": "",
-      "description": "Identity under threat: deepfakes, digital identity theft, and emerging forms of cybercrime morimor.com"
-    },
-    {
-      "title": "Mizoram: MPCC president urges CM, BJP president to speak up for persecuted Christians - NE NOW",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLV9meUlQOGQyYk9PbFd1cGw0NVJZWVhFTy1IY0ZZOFUyWnhrWnNOaXI4NjRjX1l2UnR5UFVhTjJaLVNmX2d1TkVjN1FCeEhHNkE1TVJ5UkFPUlBhM3VOOC13X2s4dTBwS2xJVmduR0NEUkdhekw1eU5mZTNsbnpSSmZCbFlORk5udktlaHhNNWpLSkZ3S1pYY2YzRElCMl9WWUlZaE9iMHNxdFk4aXUtbWJyNkpXWFhUMFV2QTQtN1FId3NCRWpYMdIByAFBVV95cUxPa0wwQjN4eTZocEtQVk1RRno1Yy1VaW12cXRCTDdyQTNyVHZrc3JRQzlaa3YzU0lNWUtWc3V6RkZDQVJLV3dzSk9OUGZjcHFfNXlKd2RhQlpJbHNYc3lheW1zUmVXSjFjYmlpeHloQjlPMk1IQmhIT1lXaldKaWQyZlh1dEdrMm9XazRpQ0FTdnRTV2NtWXAyYlAxUGtjcmhnWU9RN2tocGJYbGNEOHRoWk5ZTmFFRmxlN3YtcERtSWV6ZGV6Q3QyRg?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-23T05:06:45+00:00",
-      "image": "",
-      "description": "Mizoram: MPCC president urges CM, BJP president to speak up for persecuted Christians NE NOW"
-    },
-    {
-      "title": "M 4.7 - 7 km SE of El Cacao, Panama",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-23T00:45:13.918000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
     }
   ]
 }
