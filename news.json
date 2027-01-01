@@ -1,6 +1,132 @@
 {
-  "updated_at": "2027-01-01T07:42:53.278625+00:00",
+  "updated_at": "2027-01-01T16:07:55.156460+00:00",
   "articles": [
+    {
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T15:49:49+00:00",
+      "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492",
+      "description": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict"
+    },
+    {
+      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Israel",
+      "published": "2027-01-01T15:39:51+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+    },
+    {
+      "title": "Trump escalates trade war with Canada over vehicle tariffs",
+      "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T15:07:29+00:00",
+      "image": "https://s.france24.com/media/display/1bae2468-05e7-11f2-8efc-59ec80bf33d0/w:1024/p:16x9/EN-20270101-140822-141001-CS.jpg",
+      "description": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports."
+    },
+    {
+      "title": "Israeli strikes in Gaza kill at least 14",
+      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "source": "The Guardian World",
+      "category": "Israel",
+      "published": "2027-01-01T15:01:43+00:00",
+      "image": "https://i.guim.co.uk/img/media/4d3fdd8a41a04404b244b22093959f2af3a1345c/406_0_4076_3260/master/4076.jpg?width=140&quality=85&auto=format&fit=max&s=5c51a67fea3e5571828fe0fff3e85d53",
+      "description": "At least seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 14 Palestinians in one of the bloodiest single days since the new government of Gadi Eis"
+    },
+    {
+      "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+      "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T15:00:22+00:00",
+      "image": "https://i.guim.co.uk/img/media/42a3fc6531aed13cc35a5e63894c369d8ecde5d3/27_0_6422_5138/master/6422.jpg?width=140&quality=85&auto=format&fit=max&s=13a474705d7314453ebdd8939c446c08",
+      "description": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increasingly hard to leave behind this year, industry fig"
+    },
+    {
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T14:39:55+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg",
+      "description": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead."
+    },
+    {
+      "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+      "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+      "source": "France 24",
+      "category": "Israel",
+      "published": "2027-01-01T13:34:34+00:00",
+      "image": "https://s.france24.com/media/display/9bbed0bc-05e7-11f2-8b01-59ec80bf33d0/w:1024/p:16x9/AFP-20270101-E3RQ3CX-v1-MidRes-PalestinianIsraelConflictGaza.jpg",
+      "description": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisen"
+    },
+    {
+      "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+      "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T13:26:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/05fdf4a5d6ac25c008aad996bb23106f12f0af5d/295_30_1243_994/master/1243.jpg?width=140&quality=85&auto=format&fit=max&s=cd52a3db574912521f6e44296850b26d",
+      "description": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s reso"
+    },
+    {
+      "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+      "source": "NPR",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T12:23:19+00:00",
+      "image": "",
+      "description": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year."
+    },
+    {
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Natural Disasters",
+      "published": "2027-01-01T12:16:53+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg",
+      "description": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
+    },
+    {
+      "title": "Six civilians killed in Ukraine truce",
+      "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T11:44:04+00:00",
+      "image": "https://s.france24.com/media/display/76da0596-05d8-11f2-8614-59ec80bf33d0/w:1024/p:16x9/EN-20270101-121028-121218-CS.jpg",
+      "description": "Russians and Ukrainians marked the New Year on Friday amid a temporary pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have accused each other of violating the terms of the truce"
+    },
+    {
+      "title": "14 killed in Israeli strikes on Gaza",
+      "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+      "source": "France 24",
+      "category": "Israel",
+      "published": "2027-01-01T11:43:12+00:00",
+      "image": "https://s.france24.com/media/display/47724b88-05d8-11f2-bfb6-595a5dbdf734/w:1024/p:16x9/EN-20270101-120423-120743-CS.jpg",
+      "description": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the enclave. The killings have continued despite the change o"
+    },
+    {
+      "title": "15 injured since ceasefire began on December 30, Kyiv says",
+      "url": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T09:26:15+00:00",
+      "image": "https://s.france24.com/media/display/ec23f0d2-05c4-11f2-a104-59ec80bf33d0/w:1024/p:16x9/EN-20270101-100609-100755-CS.jpg",
+      "description": "Russians and Ukrainians welcomed the New Year on Friday amid a fragile pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have accused each other of violating the terms of the truce"
+    },
+    {
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-01T06:13:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+      "description": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+    },
     {
       "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
       "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
@@ -36,6 +162,15 @@
       "published": "2026-12-31T23:20:27+00:00",
       "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
       "description": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday,"
+    },
+    {
+      "title": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
+      "url": "https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california",
+      "source": "France 24",
+      "category": "Natural Disasters",
+      "published": "2026-12-31T22:02:03+00:00",
+      "image": "https://s.france24.com/media/display/cf28a216-0565-11f2-b767-59ec80bf33d0/w:1024/p:16x9/6932653ee19ad61dd6dc658b92f34a6fbb2aeeb4.jpg",
+      "description": "A barrage of El Nino-charged storms drenched southern California and even spun off a tornado Thursday, as forecasters warned the most severe weather would land overnight in the first hours of 2027."
     },
     {
       "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
@@ -198,6 +333,15 @@
       "published": "2026-12-31T07:29:45+00:00",
       "image": "",
       "description": "Lebanese diaspora delegation visits Israel, sees once-in-a-generation opportunity for peace All Israel News"
+    },
+    {
+      "title": "Turkey says it removed Russian air defense systems from country in bid to clear US sale of F-35s - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTEtvTGpoeWJ2SXlsSVpibXlWUW0yMG95RFhkZzNnOFFYQS00OVBFQ21LWXE3TUUxNUozTGRkTXBxdWhnRUJzel9QZVlNbXEwaWJPbWFXajQtR2dSXzNoM0RybXZhYi1NaVpob3dYaDlTREVQUjNoM2dIbDFsMnhRREdhTmRheFZQT05YR0c5LWJHODJYNHQwMjU3MmNTM2FnZm9fYVpYb0doakRsN3RWamttN1Y3ZE8wVlUxY2tiWQ?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2026-12-31T07:29:45+00:00",
+      "image": "",
+      "description": "Turkey says it removed Russian air defense systems from country in bid to clear US sale of F-35s All Israel News"
     },
     {
       "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
@@ -2556,150 +2700,6 @@
       "published": "2026-12-23T00:45:13.918000+00:00",
       "image": "",
       "description": "USGS earthquake event"
-    },
-    {
-      "title": "M 4.7 - 62 km NW of Abra Pampa, Argentina",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-23T00:05:05.160000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "Israeli medical staff strike to protest attacks against Arab doctors - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVm5hN1JyOFIzdmxkWVNpOW5MMHZ2b1FaOVlDR3c5Vm9nUFJMZWU0NWRZTVVHNWZFT0pMdGNTS3lfdXpiaUYzeGR6UTNucnZiTXRuVlI4dmM3ODB0UXZQTi1adk52dndnTWN0YlpPXzR0U2dsOW1oOEZzR2ZGQmVYMDZKRmUzYmRtMEg2TTBmTUprN3pMVE9jTExB?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-22T21:58:21+00:00",
-      "image": "",
-      "description": "Israeli medical staff strike to protest attacks against Arab doctors All Israel News"
-    },
-    {
-      "title": "Rare UN deadlock prolongs bid by daughter of Holocaust survivors for secretary-general post - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRlZ1RUtYS2tRN25IYWt5cF9HeEtYY1o5em1KbTFkUUp6VnJvS29NX2N3OXVvQTI0XzRPaUQxQjB6bUhJcHBUMzJRQ1VNU3BMVUdyM1Y1NWR6SUEtU0g2ZjNmV2lHTlRxYmZvN2xtUjlWU2pMUEw0WHVfSnhfQnB2UmM0eUF0djFZNU9oLWF0NjRhWVRWRW9JbEVfZVRIS2UxcnIwMTZlTFdzTkFlbEhnTTRjUWE4dTdO?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-22T21:58:15+00:00",
-      "image": "",
-      "description": "Rare UN deadlock prolongs bid by daughter of Holocaust survivors for secretary-general post All Israel News"
-    },
-    {
-      "title": "‘Like a third-world country’: Finance minister slams 20-billion-shekel hole in Israel's defense budget - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUVo3bkJKY1JsTXNzbWdYbmtTQzVkYkptSEZmaGUxR2ZlMXBRRG5Udm9yalpvbGxaNW45Ym5qcS1KZmo4YXJnVnlZdEl0MnZVZkF0aU5uTU5MZnlzcHpYQVBQcnI1WEtYbklDd1gwUlRjRzhBVmI3ZUZ5LVRLNmptdzRya3hOVEZEQlBtT2ZGMnNoWkU0YXZqWER5MjFibVFfd25nc1o4ME11Vi11SXhIbl9oQ3lxWUszOEVkd3hNc2djUQ?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-22T21:58:14+00:00",
-      "image": "",
-      "description": "‘Like a third-world country’: Finance minister slams 20-billion-shekel hole in Israel's defense budget All Israel News"
-    },
-    {
-      "title": "M 5.2 - 229 km SE of Hihifo, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-22T20:21:08.767000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "New government app: Luxembourg to launch digital identity wallet Walletz - RTL Today",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOUJ1MDd6YVUybXhSdExSTkN1OWVoRzhiX3ZjVnViLUxLUnZFZFpfUDVXMTJja21zbTFnbnZtckttejN2RWdORmV0S2ZkV21EVzZvT1pyYUdHaFhmQlJ5amx2NlcxcVA4djZ1ZGhqZE1mbmROOWpzRTJiQ2w1bUYyaC1SX3FEc1BOX2JyTFU5ekctelJZeHladTFrOWpjc01wWnlERHh6Szl0ckVhb3c?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-22T20:13:18+00:00",
-      "image": "",
-      "description": "New government app: Luxembourg to launch digital identity wallet Walletz RTL Today"
-    },
-    {
-      "title": "Political Tensions Surge in Israel Over Iran Allegations and Protests Ahead of US Trip | KAN 11 - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcTFWRmdXOHgzSkltaFdRcTVKYU9wWmJTVDNyZWFqTS0zWmd4WmtxcUlTTmVzMGg4VEgzeG5pcVc4UEtEeWRBbml2LW1femttN0JCdk9HZy1fT2l2TDlGaENxQkZkOXFWekRFYWtDaWVLRWhMeVo0X2NZU29HRk1jb2lnamVkUmF0bjBJUEdnWUF3NnJRV0FENUFxWDFRRGd1WXhnN2VKS1BmNmJOTmo3Ri1LdjRqcU80UG5kZ0NjbnJBU2tB?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-22T20:01:06+00:00",
-      "image": "",
-      "description": "Political Tensions Surge in Israel Over Iran Allegations and Protests Ahead of US Trip | KAN 11 All Israel News"
-    },
-    {
-      "title": "M 4.7 - 152 km WSW of Santa Genoveva de Docordó, Colombia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-22T19:55:01.062000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "Acheter-Louer.fr brings digital ID to French real estate with 10% stake in Talao - Biometric Update",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNelE0WUN6NFZUZGhCT3RaT1NpTUpfa1RmczRRdnllUE56VUNWRGxWZFFVRWF4c2txWWhqQ2JBU0hkenZzaTAyaHpQNnRRdjdYRllQWlBxMl94RkloeDVOVDJLdGU3Y2FENkJ3YXBfUDZRSTVmd25MdEsycmxQOTRHZWRBZXFPQkhlVmx2U0VRalpBS3pvejNxTUJ0UC11VEZGOVBwSzlPS05yeGV4WmFxZC1lV2pyazJGcVE?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-22T19:41:00+00:00",
-      "image": "",
-      "description": "Acheter-Louer.fr brings digital ID to French real estate with 10% stake in Talao Biometric Update"
-    },
-    {
-      "title": "Gaza: A Christmas of solidarity with those who suffer - Church in Need",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY0hLRGtmX2sxX1NjUmJiZUpUX25Da1otbFFjQTNDT0RTd2FpSGc0QUZISWZveXBKVVNITHI1VHN0Q0NFTGdHLXFHX2dlZHhQTVZrS0NpZjFiU2hYSXJSVWNrb3dwZUlpZGpURXczVnhEX0h4TWtjN1lDeEE5b19pb2tmWk9MOE1hdmc?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-22T19:12:18+00:00",
-      "image": "",
-      "description": "Gaza: A Christmas of solidarity with those who suffer Church in Need"
-    },
-    {
-      "title": "ID yourself with a smile: how YVR is building trusted digital identity - International Airport Review",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRVZwYmFmd3A0WU5LNll5akNZcmt0YzItbzhtakhEeGxtemV0eU1IY0tIX1RYZVFBcURFcEV2SGF2N1NNX0otR3pNV21Qb2czMmQzMmJ6b0EyZlM4eEZNSlhxNnR0SUQzc3lDYmRMLW5FUVlmaHFOREppekhBcVJsd2M0b2hjUzZWYmNmdW1Gek5rRF9wVDE4cEZiTXU5QW9YNEF1SEpEUjNGUkpaZEplZkp3Tnd5ajBCXzNfeUhmcGFhT1JkQ3N6MU9RM2x0cUo4TEhHbkpzWGd4NkJlZFYwSnFhVmxEUmswZncw?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-22T18:30:51+00:00",
-      "image": "",
-      "description": "ID yourself with a smile: how YVR is building trusted digital identity International Airport Review"
-    },
-    {
-      "title": "M 5.4 - 120 km S of Akureyri, Iceland",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-22T17:43:31.332000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "At least three Christians murdered and dozens kidnapped in Mozambique - Church in Need",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdU8tQUhEdHVrRGNtaUJFSjNMQlNTVWk2S3V6V01McHRZWURFUlBHb3RwRW9OdXlmYXlacXg3N3YwMzhwXzJibThzWW5kN0x6aHRIT2h2cFBXSEZ2bG9GZUU1RndDTkVOeDJkbHQ2RE1jQUoyNWFsNUsyWEs1Sk9TRnk4cWpRbnN5QjBkX19LSXRmenB4LWt4akVDMmo2QWxx?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-22T17:42:18+00:00",
-      "image": "",
-      "description": "At least three Christians murdered and dozens kidnapped in Mozambique Church in Need"
-    },
-    {
-      "title": "M 4.6 - Carlsberg Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-22T16:37:59.594000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "M 4.8 - 2 km WNW of Agrón, Spain",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-22T16:32:35.699000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "From Iran to Gaza: What to expect from first Trump-Eisenkot meeting - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTU14dFJ2RVAteldIblBSUWZ3WXIyWG10VUdSTjNsSXo5S3c4M0VtbFRMLVRTaEY3WVFJdy10NXhiU0xHc2lIeWRTcVppNDdLSUtNWHpfemluYzM3U3BsVTJENGhsV3lORng1Y3BuQlhTZk1WZUhBNXBERTZRcVRaTV9OQ2NRbVprcXQwTUU1eWNHb2tRQlEw?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-22T16:18:24+00:00",
-      "image": "",
-      "description": "From Iran to Gaza: What to expect from first Trump-Eisenkot meeting All Israel News"
     }
   ]
 }
