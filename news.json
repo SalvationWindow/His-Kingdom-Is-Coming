@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-31T19:04:47.950194+00:00",
+  "updated_at": "2027-01-01T00:45:47.131900+00:00",
   "articles": [
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-31T23:49:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+    },
+    {
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-31T23:20:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
+      "description": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday,"
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+      "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-31T21:51:20+00:00",
+      "image": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg",
+      "description": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely ho"
+    },
     {
       "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
       "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
@@ -63,6 +90,15 @@
       "published": "2026-12-31T13:24:24+00:00",
       "image": "https://i.guim.co.uk/img/media/befe92f51a17fccb83948d1197244a9b795168aa/421_236_1085_868/master/1085.jpg?width=140&quality=85&auto=format&fit=max&s=02a9b0b71d6346dd66930a400ef9a13e",
       "description": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at h"
+    },
+    {
+      "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2026-12-31T13:05:52+00:00",
+      "image": "https://i.guim.co.uk/img/media/f942fdd071af73aa8844272302cd8930f0647f68/266_0_1869_1496/master/1869.jpg?width=140&quality=85&auto=format&fit=max&s=fef248be348f28b655ac9ec99e7754ed",
+      "description": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash A"
     },
     {
       "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
@@ -2664,42 +2700,6 @@
       "published": "2026-12-22T13:46:38+00:00",
       "image": "",
       "description": "Parliament Approves European Digital Identity Wallet Bill on First Reading БТА"
-    },
-    {
-      "title": "Morocco names first ambassador to Israel as Jerusalem appoints Moroccan-born envoy - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc0o2dDk4Vk5BQnZRRmo5cXo1SEszR1pGRUhyWHl5X0RFZTdpQ2VwQmZpV3JXYjIxY3lGakprSjdiWnpwOUNmMmxuTkxYcUpjVlFlWGpVXzF0ZV9LNUlMcGwzb3RBNUFrZ05ZTmoxY1FPRTJHck1fLXVGTUZpakEtMkE4MEVBc1hrWGJjLXZnRzBjQ2RvZlhOMXBaTHFrWmVON201TXlOaDU5dGg3?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-22T13:24:03+00:00",
-      "image": "",
-      "description": "Morocco names first ambassador to Israel as Jerusalem appoints Moroccan-born envoy All Israel News"
-    },
-    {
-      "title": "Aadhaar App Offline Verification: Centre Asks Ministries, Departments To Adopt New Digital Identity System - News18",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaTNKU3ptTmpCbnFoYmlZUmlkdE1wazhLWWNrSkFYSnQ2Q2x5al9fRGZ1YmsyUmw2VkJXcjBwSTBZcVk1cXNVeUlzWDRIMHFLSnlNNy1icGhEdUFmMkJQME5wc0VMVjNBNjFZQ1J6TVY0Sms3RHJxcFMzaGtySHRXRDdGVzdyaXc4YVpTbl9UQ1hUZFJvRVR4a3dzR29kTnltVTJrM29FVTVUZFpoa0ZYQUllOEE0RlZXa0h4Mmc5eS14OXVDX2xaUzUxb3p5RXZVZms1b18wblB6bFVJVHZibE56MTBBX0hrbjBj0gHwAUFVX3lxTE9VNEUySGRhSXJNVG1lSFdfb3U0X1VETTg4bXhUX3YyczdxcXRrajZKQ1lKamF2d2VVVFBMNmpkcF9abEpVekRxcFBWRFNxTTBpazBQSkZQdTh2ZHVVU3Z1dE45eVJWSUhCRk1kai1WSG9UeFNMQlc3R2dKLXBLQkNpd3RnMnhGdzZPQUZWOURCSjZBemk4NENJUE4yWFZPZEtfSGtCa1ZtTV9QVVpUSWszS0dzbkdmbVdmQTRnRWhfbVh2dUlXdmVLWlc5NTRNejcxVDllSWxtZEEwaXF2bUtkOUVWbUY3bzlPZC1aZ2pZTw?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-22T13:21:58+00:00",
-      "image": "",
-      "description": "Aadhaar App Offline Verification: Centre Asks Ministries, Departments To Adopt New Digital Identity System News18"
-    },
-    {
-      "title": "Indian Catholic prelate criticized for suggesting Christians join BJP - ucanews.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX2hWWWVQUE5sQzdkeHZ3TmNCMHZVTGl2RTdBdEs2c19YSm92TmVhNkx3LUY4RWJRc2Vsa3oxZUhxckVvS0daR0FadzJVcU1EbExSYUNZbTVoY2FsX2luYW5GdlRlUnU2UkNESjU4Wjk3em92V3NmQjJfSUJ2V3RUbllTd2RmS2F6VmFWU1ZuR2M0UkU3Qy0wYjFPTDZYWFRUaUVlZHRGTTbSAacBQVVfeXFMUFBnZmx2bVVGbmIxbFRhOGZFQW9CWDN2Q1ZkTGJ1NnNJNWRuamRfbFVQYk91UXJ6Xzlvdm9VWXZUV2hocEpJMVRuTndrNTJVY0l1OTVfX2NIZ0tlcDNlZmcwdXhtTkMwRVN5Q05NYWYwdWtLdHUydndyR1VLZEViVG9pWWhhT01KRWpfUVlxRWxXU3E4LVlMSlFEU0Vua2FXSWd2X0lFc1k?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-22T12:13:00+00:00",
-      "image": "",
-      "description": "Indian Catholic prelate criticized for suggesting Christians join BJP ucanews.com"
-    },
-    {
-      "title": "Israeli startups target commercial opportunities in growing space economy - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3B5Nm91V2hHYnBNWmp2WGllR1pNNGYzaFRwX05oNzdOTDduY2wtaElja1RLMWVVaDhRTEVGOElJSzhRTFFtZVJvbzk5TVQ4YUxVZWd0TDFRRzN0TUV5VWhwcGhHUzZNMlRldDBoZ0EyR3VfVjZTeWNmVlZ6RF9TaFFoZjd5UERpQTJsYzBRaFlWZVh1WW5mdERWd2FDQXBf?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-22T11:05:36+00:00",
-      "image": "",
-      "description": "Israeli startups target commercial opportunities in growing space economy All Israel News"
     }
   ]
 }
