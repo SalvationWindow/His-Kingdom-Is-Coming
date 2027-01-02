@@ -1,6 +1,69 @@
 {
-  "updated_at": "2027-01-01T22:18:37.448453+00:00",
+  "updated_at": "2027-01-02T02:56:47.342019+00:00",
   "articles": [
+    {
+      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-02T02:43:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2",
+      "description": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Ch"
+    },
+    {
+      "title": "US and Israel launch strikes on Iran",
+      "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+      "source": "France 24",
+      "category": "Israel",
+      "published": "2027-01-02T02:29:23+00:00",
+      "image": "https://s.france24.com/media/display/7db2fb68-0653-11f2-a0ce-595a5dbdf734/w:1024/p:16x9/EN-20270102-030208-030409-CS.jpg",
+      "description": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded."
+    },
+    {
+      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-02T02:24:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06",
+      "description": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy:"
+    },
+    {
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "source": "The Guardian World",
+      "category": "Israel",
+      "published": "2027-01-02T02:14:50+00:00",
+      "image": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=4193f78973679773446102f4e3f25319",
+      "description": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military ope"
+    },
+    {
+      "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+      "source": "France 24",
+      "category": "Israel",
+      "published": "2027-01-02T02:04:40+00:00",
+      "image": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
+      "description": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wi"
+    },
+    {
+      "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-02T00:30:16+00:00",
+      "image": "https://i.guim.co.uk/img/media/a4b36cc3e421e30c09f71d6aa0fa5ca3097a3717/326_0_3233_2587/master/3233.jpg?width=140&quality=85&auto=format&fit=max&s=477d2d603d573281c5d2d9cf4011d13d",
+      "description": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday nig"
+    },
+    {
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "source": "NPR",
+      "category": "Israel",
+      "published": "2027-01-01T23:48:46+00:00",
+      "image": "",
+      "description": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response."
+    },
     {
       "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
       "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
@@ -2637,69 +2700,6 @@
       "published": "2026-12-23T09:45:38+00:00",
       "image": "",
       "description": "In first meeting with PM Eisenkot, Trump says no ‘immediate plan’ for Iran strikes All Israel News"
-    },
-    {
-      "title": "EU announces goodwill gestures toward Israel as relations reset - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQak1uYXhyYzZ6ZTd4a0drMkZXZG1IUWthY1FvdzU3WUx5UGVwRFhjNDk5Nlg2ak1MVWw3UTNoXzV1X0twNDN4ZVlpUThtMHROYzhrZEthSGp3RW54MXE2TXpyQzNUeElMTURhUExRQ3dBT0xsRkJMTVdKWDRuVGNJVmplZHBiazZwaHJ3em9TSjNlQl9nUDcybXFidw?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-23T09:35:41+00:00",
-      "image": "",
-      "description": "EU announces goodwill gestures toward Israel as relations reset All Israel News"
-    },
-    {
-      "title": "Bus lines in Haifa neighborhood suspended after attack on Druze bus driver - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNG9rcF9GNERMZEw2dEpJSFNsM2pGOFpUZGxwMU5DRkF0Y19UZjNicldhdTBTNFJiU0RwcDdRel9ITGUxeXJveVpOTFBseHBMWFc0YUtpUHpUSzhlUTg0bmY1VDdueDEwT3A0TTlrc2ZKLWczalVyRERqMHlJbERQdm9jaEREa2YxQW4weDdzX19ZWFRwX0RLdGgzT0JPOF9LLUozOVBCZUNWUQ?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-23T09:35:39+00:00",
-      "image": "",
-      "description": "Bus lines in Haifa neighborhood suspended after attack on Druze bus driver All Israel News"
-    },
-    {
-      "title": "Digital Identity Bill ratified - Edition.mv",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBNcHZsdlVFaW9MRVZuX01aN1MzUmtjY241RHg0RWF5VWprR2RvOV9iWlBGc2pjeXZPZmxvSFV5V0Z1Wm8?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-23T09:30:26+00:00",
-      "image": "",
-      "description": "Digital Identity Bill ratified Edition.mv"
-    },
-    {
-      "title": "M 4.6 - 99 km E of La Tirana, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-23T09:11:12.351000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "Christian Persecution in Mozambique and the 2026 Attacks - Christian Pure",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ISWQtNjNGSEJVWU9Wd0hBR0pHNW1henAtdncwQ25TeEtlc3FjS0FlVmlpTXFhc3J5Q0RCdXJ6X1lJek51M3JlVUdveXBsdFZWWnhpRTU1UGtKMk5hNmdfUXdHZTRoeFFDeGZDX0xGYTM0ejQ?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-23T07:53:36+00:00",
-      "image": "",
-      "description": "Christian Persecution in Mozambique and the 2026 Attacks Christian Pure"
-    },
-    {
-      "title": "M 4.9 - south of the Fiji Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-23T07:10:52.179000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "The surprising story behind the image of Islamic prayer in the Israeli Knesset - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZYeXRJWHJJVENwMm5zYi00NUtOS1lzdUdZUTZTS2pSMl9TTHdsdHlMOFlrb0NYWUZmZkNhYTBaU29xcG1kOVhRbTR0YllULWNFNlQ0NUd4clhfYXE0M0MwakV2M0x4WnRPU2FoZmVOVVdJRW5aSTZXR3ZOaGdkVXp2V3VNTkdyTUlyM2JpT19sN2w0dnJtODB5cC01NllST1pwSEtZNA?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-23T06:41:24+00:00",
-      "image": "",
-      "description": "The surprising story behind the image of Islamic prayer in the Israeli Knesset All Israel News"
     }
   ]
 }
