@@ -1,6 +1,123 @@
 {
-  "updated_at": "2027-01-02T02:56:47.342019+00:00",
+  "updated_at": "2027-01-02T10:30:01.000195+00:00",
   "articles": [
+    {
+      "title": "Iran war reignited with new strikes from US and Israel",
+      "url": "https://www.france24.com/en/iran-war-reignited-with-new-strikes-from-us-and-israel",
+      "source": "France 24",
+      "category": "Israel",
+      "published": "2027-01-02T10:19:49+00:00",
+      "image": "https://s.france24.com/media/display/d2d6e496-0695-11f2-8781-595a5dbdf734/w:1024/p:16x9/capture-b77d435a.jpg",
+      "description": "Sina Azodi, Director of the Middle East Studies program at George Washington University, is our guest."
+    },
+    {
+      "title": "US and Israel target Iran's leadership in overnight strikes relaunching war",
+      "url": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes-relaunching-war",
+      "source": "France 24",
+      "category": "Israel",
+      "published": "2027-01-02T10:16:56+00:00",
+      "image": "https://s.france24.com/media/display/ba51f152-0692-11f2-9d2c-595a5dbdf734/w:1024/p:16x9/EN-20270102-100924-101403-CS.jpg",
+      "description": "Shirli Sitbon shares her analysis."
+    },
+    {
+      "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+      "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-02T09:56:52+00:00",
+      "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5",
+      "description": "British leader reiterated need for ‘meaningful diplomacy’ in call with US president, Downing Street spokesperson says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider “alternatives” to"
+    },
+    {
+      "title": "US and Israel relaunch campaign against Iran: Two people hurt in Jerusalem",
+      "url": "https://www.france24.com/en/us-and-israel-relaunch-campaign-against-iran-two-people-hurt-in-jerusalem",
+      "source": "France 24",
+      "category": "Israel",
+      "published": "2027-01-02T09:41:07+00:00",
+      "image": "https://s.france24.com/media/display/760406fe-0690-11f2-9b6d-b345180e84f4/w:1024/p:16x9/2027-01-01T235228Z-648453084-RC2ZJPAP45XF-RTRMADP-3-IRAN-CRISIS-USA-ISRAEL.jpg",
+      "description": "One of two people injured by falling debris from a missile interception in Jerusalem was in serious condition on Saturday, Israel’s rescue services said. Noga Tarnopolsky has more."
+    },
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Israel",
+      "published": "2027-01-02T09:33:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+      "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+    },
+    {
+      "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-02T09:01:35+00:00",
+      "image": "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=140&quality=85&auto=format&fit=max&s=41107313ad03ecd3a14b8d6ceeebb241",
+      "description": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him "
+    },
+    {
+      "title": "🔴 Saudi Arabia, Bahrain, Iraq, Oman… Iran hits back after US-Israeli strikes. Follow our live coverage",
+      "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+      "source": "France 24",
+      "category": "Israel",
+      "published": "2027-01-02T08:06:55+00:00",
+      "image": "https://s.france24.com/media/display/6934928a-068c-11f2-b8ff-b345180e84f4/w:1024/p:16x9/AFP-20270102-E3TX2NR-v3-HighRes-TopshotUsIranIsraelWar.jpg",
+      "description": ""
+    },
+    {
+      "title": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran",
+      "url": "https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran",
+      "source": "France 24",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-02T07:48:09+00:00",
+      "image": "https://s.france24.com/media/display/102cce64-0691-11f2-968f-dda51d11c6f2/w:1024/p:16x9/2027-01-02T031130Z-345891150-RC21KPALTZTL-RTRMADP-3-IRAN-CRISIS-WASHINGTON.jpg",
+      "description": "US Democrats vowed on Saturday to stop President Donald Trump's \"war of choice\" as the US and Israel resumed strikes on Iran. \"In a couple of days Democrats will take control of the House of Representatives and the Senate and they are already saying "
+    },
+    {
+      "title": "Air raid sirens sound amid sense of 'massive attack' across Israel",
+      "url": "https://www.france24.com/en/air-raid-sirens-sound-amid-sense-of-massive-attack-across-israel",
+      "source": "France 24",
+      "category": "Israel",
+      "published": "2027-01-02T07:01:22+00:00",
+      "image": "https://s.france24.com/media/display/0d4ea6dc-0690-11f2-b0fd-59ec80bf33d0/w:1024/p:16x9/2027-01-02T084243Z-990554046-RC28KPAXJIVR-RTRMADP-3-IRAN-CRISIS-USA-ISRAEL.jpg",
+      "description": "As Iran responded to joint Israeli-US strikes on Saturday, air raid sirens sounded across Israel giving the sense that a \"massive attack\" was underway said FRANCE 24's Jerusalem correspondent Noga Tarnopolsky."
+    },
+    {
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-02T06:53:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+      "description": "The US and Israel launched missile and drone strikes on Friday night against Iran."
+    },
+    {
+      "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+      "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-02T06:02:31+00:00",
+      "image": "https://i.guim.co.uk/img/media/80df94aefffb5950103aaebd71bda858421235f6/331_0_3494_2795/master/3494.jpg?width=140&quality=85&auto=format&fit=max&s=f68e7b0d3b36f5e9c38d162175f60503",
+      "description": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year US and Israel attack Iran – latest updates It bears the hallmarks of regime change revisited – an"
+    },
+    {
+      "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+      "source": "The Guardian World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-02T03:52:06+00:00",
+      "image": "https://i.guim.co.uk/img/media/e34d24719437665f3190d0a9c2e77dda6aec3ec2/1033_214_3038_2432/master/3038.jpg?width=140&quality=85&auto=format&fit=max&s=01c2e78ff0d37158495cd3704f15f9cf",
+      "description": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the M"
+    },
+    {
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Global Wars & Conflicts",
+      "published": "2027-01-02T03:28:53+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+      "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
+    },
     {
       "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
@@ -56,6 +173,15 @@
       "description": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday nig"
     },
     {
+      "title": "US and Israel launch new strikes on Iran as Tehran fires back",
+      "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-new-strikes-on-iran-as-tehran-fires-back",
+      "source": "France 24",
+      "category": "Israel",
+      "published": "2027-01-02T00:14:13+00:00",
+      "image": "https://s.france24.com/media/display/74abbbde-0691-11f2-ae87-b345180e84f4/w:1024/p:16x9/2027-01-02T000406Z-432948872-RC2ZJPAE9IWF-RTRMADP-3-IRAN-CRISIS-USA.jpg",
+      "description": "The United States and Israel have launched a new joint military offensive against Iran, President Donald Trump announced, ending months of relative calm. Israel reportedly attempted to assassinate Iran’s Supreme Leader Mojtaba Khamenei as part of the"
+    },
+    {
       "title": "The U.S. and Israel have launched new strikes against Iran",
       "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
       "source": "NPR",
@@ -63,6 +189,15 @@
       "published": "2027-01-01T23:48:46+00:00",
       "image": "",
       "description": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response."
+    },
+    {
+      "title": "PM EISENKOT ADDRESSES NATION AS US & ISRAEL LAUNCH NEW ATTACKS AGAINST IRAN’S TOP LEADERS & STRATEGIC TARGETS — Please pray as Iran fires missiles at Israel, Gulf states in retaliation - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQjZpRHFEbTlEYkdEU21uNE9Kc3QxbnZFNHRDZ1JGVkxKUHRyM0NUZFp1c0dLOGFpeUZtZzA3eERtRHhGeERwQktJQ1pyR0M0Ulp6RWdwc3VfdjIyVHZXcGNKN0ppSFVQa1RzMndDUTNLb2tMejNURks5dllObEU0VmlZa1kyNmh0ZDFRdXVONDF4Y0dqUjg2UVFIWHc1WHRJQ2NIYmtjUWx0YmpkZk5fUlk0U2pTTFVj?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2027-01-01T23:26:42+00:00",
+      "image": "",
+      "description": "PM EISENKOT ADDRESSES NATION AS US & ISRAEL LAUNCH NEW ATTACKS AGAINST IRAN’S TOP LEADERS & STRATEGIC TARGETS — Please pray as Iran fires missiles at Israel, Gulf states in retaliation All Israel News"
     },
     {
       "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
@@ -506,6 +641,15 @@
       "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
     },
     {
+      "title": "Shin Bet officials worried violent protest riots could turn into open rebellion - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQclZaMU4yN01qNV85LVN0aGM4enNZUzI4QU9tMXlvZUVERlI0aHhZRkFma1NTb0oxTVJlQnc1ZkN2VmFQeUM5Zm81Nk55UDBtSUlTbVhBN25WNzRCVmUtQzBiVk5zVWxrUjM1Y1p4ZlFyZHFRTFhuMHp5N1lqdk9OMGpTbkdoeERiWGVDTFhDcEdBQkVhbkpWZE9sTFZuX2NDWGpkaTNBOXQ?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2026-12-30T19:00:16+00:00",
+      "image": "",
+      "description": "Shin Bet officials worried violent protest riots could turn into open rebellion All Israel News"
+    },
+    {
       "title": "A ‘race against time’ to save the Bible’s paper trail - All Israel News",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZmpKLS1jWHlWVlVtalNjamprYUxvYkxLTzk3eVprWXdoRjFYMjc4azRjWVREQzNEZHp0dFlFOElkNGNBSGUwcXpkMU5rOVJpUUJYdTJ0NU4xUHNwMEk5WF9MZHYzUC1mUjNGRzJhU3ZrQlB4MGpMU29uV01pX2phak5n?oc=5",
       "source": "All Israel News via Google News",
@@ -648,6 +792,15 @@
       "published": "2026-12-30T10:32:41+00:00",
       "image": "",
       "description": "Global Jewish population reaches 15.9 million, driven by growth in Israel, but remains below pre-Holocaust levels All Israel News"
+    },
+    {
+      "title": "Trump received Israeli intel in 2025 warning that Cuba had acquired Iranian drones and could attempt to strike Mar-a-Lago – report - All Israel News",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQjdVUzJzbFN2NkRWWjA5YzF0U0pOMGU2MWZVU2hhNWFqUzBib09GT011UEhlbnZicUZDWGEwZFJ0Wll1NDh4cEluOVR2ZWRLOXBTU3FTZ2YzTWpudGJmUVhScFU4OHg1U0p0dDY3VVpJbnl0cVd4N3ZCSnp6YVllRUxWTUVNUHBBM1FuNm1fVzcxTWdmdXo3MnFlM3BlZ2RGZHJ5LWFtUXZ3dm1WX0dNc2JhbGI1Z1JnamJVRG1seVFDNGpQZ0g4Q1JsS2lfTXQxV0lFc2hoZFJKUTR0ZDlkOWxrRV9PT1FBeXc?oc=5",
+      "source": "All Israel News via Google News",
+      "category": "Israel",
+      "published": "2026-12-30T09:34:34+00:00",
+      "image": "",
+      "description": "Trump received Israeli intel in 2025 warning that Cuba had acquired Iranian drones and could attempt to strike Mar-a-Lago – report All Israel News"
     },
     {
       "title": "Widespread power cuts as Russia strikes ahead of truce",
@@ -2547,159 +2700,6 @@
       "published": "2026-12-23T16:22:25+00:00",
       "image": "",
       "description": "Jerusalem schools encourage students to say no to violence and racism All Israel News"
-    },
-    {
-      "title": "M 5.3 - South Sandwich Islands region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-23T16:21:55.041000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "M 4.9 - 71 km SSE of Copiapó, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-23T15:57:04.809000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "StopAntisemitism names NYC Mayor Zohran Mamdani ‘Antisemite of the Year’ for 2026 - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTlZkSFdFRm9kZWd2UE1kMFBQN2FsZV81R2hLX1Bxc09WWllYSTMzcGx3THFRMThoZXN0Rk5IWFNSclhKNVZET01RbURlQ3pMV0c5MlNTd09DSGlqdU45SlV3b1JOekZ5M0ZtY3kzaXlMR1JudGVuSS0xLVQ4TWhoOTZUcmdXbGxXLTlQVXpFSUVXRXNWcGpnNU9jOVZYQ0x0OUdLbEZROEM?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-23T15:34:19+00:00",
-      "image": "",
-      "description": "StopAntisemitism names NYC Mayor Zohran Mamdani ‘Antisemite of the Year’ for 2026 All Israel News"
-    },
-    {
-      "title": "OpenID Foundation to debut digital identity conference with focus on scaling trust - Biometric Update",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0ZtdkJUaXdoZGZCeVN6ZWpJUU5Pc24wakNIcC0weDJkR0Rvc1NQaVlhS1VfM1RuRDNRV2JRRFhPTGxPWVluSnpHcjVKckFBYXdDZFFaSllEREtFX3RhWEFkb2VvREYxRTMxX3B6OWtzSUdkMTFHVDlhRTZQMTRsR1dMMFV4TGFTTG05a3pUdTh1cTJhZTRnZmtCVjhMT05KeVcxMVRSWk1GaTMwc2tpSlVNWllqcHJMNzhXZkpB?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-23T15:25:00+00:00",
-      "image": "",
-      "description": "OpenID Foundation to debut digital identity conference with focus on scaling trust Biometric Update"
-    },
-    {
-      "title": "Nepalese foreign minister praises 'world-class' Israeli medical care for injured UN peacekeepers - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGIyYTlwZ0s2RS03ZF9iNVlETWI4RXN5WnY3ZlN4Uk90akllTjZxRy1YWjJmVU5yRE9ybk13YUZfMWpmLTRZWVQtclo4R0tTTmZrY1JJMHdLRWRwRDRjbkVfd3BBbHM3SDVwR2ZiZk1OR3AxcVJkUVlwR3M2RDFCSEhOckZtWVdId3g5SGY5LUVjeU1sOWNoTmx1eUw1STVLTTYxcUxGSV9WMU4wTTg4NWZhc1hoVGowLURkdQ?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-23T15:24:18+00:00",
-      "image": "",
-      "description": "Nepalese foreign minister praises 'world-class' Israeli medical care for injured UN peacekeepers All Israel News"
-    },
-    {
-      "title": "2026: The year celebrities spoke more openly about Jesus and faith - Premier Christian News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WMDhLd0hUV3VCeGszRWw2RG4xR3N3YlVXejY1VVBYNjVFWmdwVEVDOHN0eGEzRktwOENEdEJUMjNHcEJkSHBaLXA5bkxuUTdkV1lCVVVqVXhjdVJINXphRFNOSkRoRUF5d0t3VXBoQURjQW1sYlptdVc3VQ?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-23T15:23:05+00:00",
-      "image": "",
-      "description": "2026: The year celebrities spoke more openly about Jesus and faith Premier Christian News"
-    },
-    {
-      "title": "M 5.0 - Southwest Indian Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-23T14:38:22.906000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "M 4.5 - south of the Fiji Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82x",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-23T13:13:45.094000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "M 5.0 - north of Svalbard",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-23T13:06:54.991000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "EU Digital Identity Wallet Is Due Dec. 24: Do Tourists Need It? - https://deeparrival.com/",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOE9ELTJlZV9paUhwYWdmMWxzQVFsazhTY2tOQW53OVJ3U0EwZ1FBcDA0QlZZNk5kZ3BMcUhOcmFfYWlSeTQzQUp3eU03Zklzbkh5VmVPT1dkdzNCOGxuUlZ6YkozVU00SFhrWHdUa2M0WWxwRjRVOEFSUjJRUTFNRlZ3XzJBZ0FWSUtxU1VGWlJmZlB0ZkE?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-23T13:06:40+00:00",
-      "image": "",
-      "description": "EU Digital Identity Wallet Is Due Dec. 24: Do Tourists Need It? https://deeparrival.com/"
-    },
-    {
-      "title": "M 4.5 - 260 km ESE of Attu Station, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u86v",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-23T13:01:43.140000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "Christian persecution: Islamic State terrorists hunting and beheading Christians across Africa - GB News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSkNOSlkwbkhGcHlvM1VPN1BoQ0Y1UHBhYXc5Si1pMEJVems2MTJSamVhR2xKZDJjSXQ0ME9JNXRyVlE2b3VxNUpMV1pUbDZNY3VhZHA4dEVBS0dlUEN0Ql9ndU9FZVJUaUNfaWE4OXZtMm85Rnk4WXJ4VjFWdDJRMUxWMVBmeDdTTm05eA?oc=5",
-      "source": "Christian persecution coverage via Google News",
-      "category": "Persecution",
-      "published": "2026-12-23T12:33:26+00:00",
-      "image": "",
-      "description": "Christian persecution: Islamic State terrorists hunting and beheading Christians across Africa GB News"
-    },
-    {
-      "title": "M 4.5 - 33 km NE of Okhotsk, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82k",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-23T12:02:52.275000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "M 4.6 - south of the Kermadec Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8az",
-      "source": "USGS M4.5+ Earthquakes",
-      "category": "Natural Disasters",
-      "published": "2026-12-23T11:58:46.677000+00:00",
-      "image": "",
-      "description": "USGS earthquake event"
-    },
-    {
-      "title": "IDF strikes Hezbollah weapons site in Lebanon - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaFNqVUY5UXZVbHI1dHZEVl9FeFhmZU9UaFZYOGtEdnB3blYycDdkbW43eGdRQjdyRGtTbU41VS1mcjRSNmx3T3BzU3c0N0xDX2NKZlJObHhYN1FqaDdORVpqQjctWWpZNmhPV0VuRVphNWVDVHhkaHJrQk5HTm5qUTdYVQ?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-23T11:31:47+00:00",
-      "image": "",
-      "description": "IDF strikes Hezbollah weapons site in Lebanon All Israel News"
-    },
-    {
-      "title": "ECOWAS To Allow Passport-Free Travel With Biometric ID Cards From January - Voice Gambia",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNekZwNDZocUxURHNtUDV5YVZPazVfNHpTYUM1b1BhREJuNDdleVJwaGRlWGVyRVlxcjhrYTV2ZzZhZy1sQzVrbkZJYkxZaWNfTzEzVzN5M1Y5WmVoX3dNbWx5ZU9WN0tsTHBnb2xJM19rYXZaUlZYMkpSbkpQQ1Y3Ql9Kay11TnYxOEZOeUFqeUdJQXU0TU95bGhHdEY0MVJSR0ppeNIBpAFBVV95cUxNekZwNDZocUxURHNtUDV5YVZPazVfNHpTYUM1b1BhREJuNDdleVJwaGRlWGVyRVlxcjhrYTV2ZzZhZy1sQzVrbkZJYkxZaWNfTzEzVzN5M1Y5WmVoX3dNbWx5ZU9WN0tsTHBnb2xJM19rYXZaUlZYMkpSbkpQQ1Y3Ql9Kay11TnYxOEZOeUFqeUdJQXU0TU95bGhHdEY0MVJSR0ppeA?oc=5",
-      "source": "Digital identity and CBDC coverage via Google News",
-      "category": "The Beast System",
-      "published": "2026-12-23T11:00:22+00:00",
-      "image": "",
-      "description": "ECOWAS To Allow Passport-Free Travel With Biometric ID Cards From January Voice Gambia"
-    },
-    {
-      "title": "In first meeting with PM Eisenkot, Trump says no ‘immediate plan’ for Iran strikes - All Israel News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXJUaDNmN3pTOVVGRWR1NDFNNUlpOEdiV1lvUEc5SmNDaExwY29aMlk4bW5mVkUtVk02ZEloUE1tVVdTRElydFFINnROU0xJU0RVQkE5Q1oyaDRiRzRJUWtSVDVyTEwxOFJZZEtGMHBaeVVYdHlmbmktdUtPaThCMWc0b0VhY2tkSFRBMGMtRUd6Wmt3ejlSdFpyWnBVa3ZDTmZWUQ?oc=5",
-      "source": "All Israel News via Google News",
-      "category": "Israel",
-      "published": "2026-12-23T09:45:38+00:00",
-      "image": "",
-      "description": "In first meeting with PM Eisenkot, Trump says no ‘immediate plan’ for Iran strikes All Israel News"
     }
   ]
 }
